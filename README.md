@@ -11,6 +11,16 @@ Descripcion:
 El almacen “La Economica” necesita controlar las entradas y salidas de un product y saber cuando reponerlo. 
 
 
+Datos de entrada:
+
+Codigo del producto (3 digitos)
+Nombres del producto
+Costo del producto (decimal mayor que 0)
+Existencia inicial (entero desde 0)
+Existencia minima (entero mayor que 0)
+Cantidad del movimiento
+Tipo de movimiento (entrada o salida)
+
 
 
 

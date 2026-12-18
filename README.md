@@ -22,7 +22,23 @@ Cantidad del movimiento
 Tipo de movimiento (entrada o salida)
 
 
+Processamiento:
 
+Validar los datos utilizando ErrorProvider
+Registrar y almacenar los datos del producto en variables
+Bloquear los campos despues del registro
+Sumar las cantidades cuando se selecciona Entrada
+Restar las cantidades cuando se selecciona Salida
+Evitar que una salida supere la existencia disponible
+Mostrar una advertencia cuando la existencia sea menor o igual al minimo
+Permitir registrar un nuevo producto limpiando y desbloqueando los campos
+
+Datos de salida:
+
+Existencia actualizada
+Valor total del inventario en RD$
+Mensajes de error y advertencia
+Confirmacion de registro y movimientos aplicados
 
 <img width="802" height="386" alt="image" src="https://github.com/user-attachments/assets/4b8c24d2-f6e4-4f3a-acf8-33d094494c74" />
 
